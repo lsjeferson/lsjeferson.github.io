@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "casa",
+  "version": 1,
+  "senses": [
+    {
+      "senseId": "301", "spelling": "chair", "meaning": "assento", "translationPt": "Cadeira (assento)",
+      "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "1", "name": "Cotidiano" }],
+      "hints": ["She sat on a wooden ___ by the window."]
+    },
+    {
+      "senseId": "302", "spelling": "wake up", "meaning": "despertar", "translationPt": "Acordar (despertar)",
+      "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "1", "name": "Cotidiano" }],
+      "hints": ["I usually ___ at seven in the morning."]
+    }
+  ]
+}
