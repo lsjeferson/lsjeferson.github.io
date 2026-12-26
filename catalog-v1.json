@@ -4,6 +4,6 @@
   "packages": [
     { "id": "casa", "version": 1, "title": "Em casa" },
     { "id": "cidade", "version": 1, "title": "Na cidade" },
-    { "id": "pratica", "version": 1, "title": "Pr?tica variada" }
+    { "id": "pratica", "version": 1, "title": "Prática variada" }
   ]
 }
