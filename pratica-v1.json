@@ -1,0 +1,223 @@
+{
+  "schema": 1,
+  "id": "pratica",
+  "version": 1,
+  "senses": [
+    {
+      "senseId": "401", "spelling": "bread", "meaning": "alimento assado à base de farinha",
+      "translationPt": "Pão (alimento)", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "4", "name": "Alimentação" }],
+      "hints": ["She cut two slices of ___ for breakfast."]
+    },
+    {
+      "senseId": "402", "spelling": "cheese", "meaning": "alimento feito de leite",
+      "translationPt": "Queijo (alimento)", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "4", "name": "Alimentação" }],
+      "hints": ["The pizza is covered with melted ___."]
+    },
+    {
+      "senseId": "403", "spelling": "grapes", "meaning": "uvas como fruta",
+      "translationPt": "Uvas (frutas em cacho)", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "4", "name": "Alimentação" }],
+      "hints": ["We picked a bunch of purple ___ from the vine."]
+    },
+    {
+      "senseId": "404", "spelling": "flour", "meaning": "farinha usada em massas",
+      "translationPt": "Farinha (ingrediente em pó)", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "4", "name": "Alimentação" }],
+      "hints": ["Add two cups of ___ before mixing the dough."]
+    },
+    {
+      "senseId": "405", "spelling": "stir", "meaning": "mexer uma mistura com utensílio",
+      "translationPt": "Mexer (uma mistura com colher)", "level": { "id": "2", "name": "Intermediário" },
+      "categories": [{ "id": "4", "name": "Alimentação" }],
+      "hints": ["Use a spoon to ___ the soup."]
+    },
+    {
+      "senseId": "406", "spelling": "simmer", "meaning": "cozinhar com fervura suave",
+      "translationPt": "Cozinhar em fervura branda", "level": { "id": "3", "name": "Avançado" },
+      "categories": [{ "id": "4", "name": "Alimentação" }],
+      "hints": ["Let the sauce ___ gently over low heat."]
+    },
+    {
+      "senseId": "407", "spelling": "ticket", "meaning": "bilhete que dá direito de embarcar",
+      "translationPt": "Bilhete (para embarcar)", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "2", "name": "Viagens" }],
+      "hints": ["Show your ___ to the conductor before boarding."]
+    },
+    {
+      "senseId": "408", "spelling": "train", "meaning": "veículo que circula sobre trilhos",
+      "translationPt": "Trem (transporte ferroviário)", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "2", "name": "Viagens" }],
+      "hints": ["The ___ left the station at eight."]
+    },
+    {
+      "senseId": "409", "spelling": "map", "meaning": "representação visual de um lugar",
+      "translationPt": "Mapa (para orientação)", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "2", "name": "Viagens" }],
+      "hints": ["Use the ___ to find the museum."]
+    },
+    {
+      "senseId": "410", "spelling": "platform", "meaning": "área ferroviária de embarque",
+      "translationPt": "Plataforma (de embarque na estação)", "level": { "id": "2", "name": "Intermediário" },
+      "categories": [{ "id": "2", "name": "Viagens" }],
+      "hints": ["We waited on ___ four before boarding."]
+    },
+    {
+      "senseId": "411", "spelling": "luggage", "meaning": "conjunto de bagagens de uma viagem",
+      "translationPt": "Bagagem (malas de viagem)", "level": { "id": "2", "name": "Intermediário" },
+      "categories": [{ "id": "2", "name": "Viagens" }],
+      "hints": ["We collected our ___ from the carousel."]
+    },
+    {
+      "senseId": "412", "spelling": "check in", "meaning": "registrar chegada para um voo",
+      "translationPt": "Fazer check-in (para embarcar em um voo)", "level": { "id": "2", "name": "Intermediário" },
+      "categories": [{ "id": "2", "name": "Viagens" }],
+      "hints": ["You can ___ for your flight using the airline app."]
+    },
+    {
+      "senseId": "413", "spelling": "desk", "meaning": "mesa usada para trabalhar",
+      "translationPt": "Mesa de trabalho", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "5", "name": "Trabalho" }],
+      "hints": ["The laptop is on her ___."]
+    },
+    {
+      "senseId": "414", "spelling": "meeting", "meaning": "encontro de trabalho agendado",
+      "translationPt": "Reunião (de trabalho)", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "5", "name": "Trabalho" }],
+      "hints": ["The team will discuss the project at the ___."]
+    },
+    {
+      "senseId": "415", "spelling": "deadline", "meaning": "prazo final de entrega",
+      "translationPt": "Prazo final (para entregar algo)", "level": { "id": "2", "name": "Intermediário" },
+      "categories": [{ "id": "5", "name": "Trabalho" }],
+      "hints": ["The ___ for submitting the report is Friday."]
+    },
+    {
+      "senseId": "416", "spelling": "spreadsheet", "meaning": "documento com células para organizar dados",
+      "translationPt": "Planilha (eletrônica)", "level": { "id": "2", "name": "Intermediário" },
+      "categories": [{ "id": "5", "name": "Trabalho" }],
+      "hints": ["She entered the figures in a ___."]
+    },
+    {
+      "senseId": "417", "spelling": "follow up", "meaning": "retomar contato para dar continuidade",
+      "translationPt": "Retomar o contato (para dar continuidade)", "level": { "id": "2", "name": "Intermediário" },
+      "categories": [{ "id": "5", "name": "Trabalho" }],
+      "hints": ["Please ___ with the client about the proposal."]
+    },
+    {
+      "senseId": "418", "spelling": "take notes", "meaning": "anotar informações enquanto escuta ou lê",
+      "translationPt": "Fazer anotações (durante uma reunião)", "level": { "id": "2", "name": "Intermediário" },
+      "categories": [{ "id": "5", "name": "Trabalho" }],
+      "hints": ["Bring a notebook so you can ___ during the presentation."]
+    },
+    {
+      "senseId": "419", "spelling": "river", "meaning": "curso natural de água",
+      "translationPt": "Rio (curso de água)", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "6", "name": "Natureza" }],
+      "hints": ["The bridge crosses the ___."]
+    },
+    {
+      "senseId": "420", "spelling": "forest", "meaning": "área extensa coberta de árvores",
+      "translationPt": "Floresta (área arborizada)", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "6", "name": "Natureza" }],
+      "hints": ["We followed a trail through the ___."]
+    },
+    {
+      "senseId": "421", "spelling": "leaf", "meaning": "folha individual de uma planta",
+      "translationPt": "Folha (de uma planta)", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "6", "name": "Natureza" }],
+      "hints": ["A yellow ___ fell from the tree."]
+    },
+    {
+      "senseId": "422", "spelling": "sunset", "meaning": "ocasião em que o sol desaparece no horizonte",
+      "translationPt": "Pôr do sol", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "6", "name": "Natureza" }],
+      "hints": ["We watched the ___ from the beach."]
+    },
+    {
+      "senseId": "423", "spelling": "waterfall", "meaning": "queda natural de água de uma altura",
+      "translationPt": "Cachoeira (queda de água)", "level": { "id": "2", "name": "Intermediário" },
+      "categories": [{ "id": "6", "name": "Natureza" }],
+      "hints": ["The hikers could hear the ___ from the valley."]
+    },
+    {
+      "senseId": "424", "spelling": "drought", "meaning": "período prolongado sem chuva suficiente",
+      "translationPt": "Seca (período prolongado sem chuva)", "level": { "id": "3", "name": "Avançado" },
+      "categories": [{ "id": "6", "name": "Natureza" }],
+      "hints": ["Crops failed during the long ___."]
+    },
+    {
+      "senseId": "425", "spelling": "sleep", "meaning": "dormir durante a noite",
+      "translationPt": "Dormir (durante a noite)", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "7", "name": "Saúde" }],
+      "hints": ["Try to ___ for eight hours tonight."]
+    },
+    {
+      "senseId": "426", "spelling": "stretch", "meaning": "alongar os músculos",
+      "translationPt": "Alongar os músculos", "level": { "id": "2", "name": "Intermediário" },
+      "categories": [{ "id": "7", "name": "Saúde" }],
+      "hints": ["Remember to ___ your legs after running."]
+    },
+    {
+      "senseId": "427", "spelling": "fever", "meaning": "elevação da temperatura corporal",
+      "translationPt": "Febre (temperatura corporal alta)", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "7", "name": "Saúde" }],
+      "hints": ["A temperature of 39 degrees may indicate a ___."]
+    },
+    {
+      "senseId": "428", "spelling": "appointment", "meaning": "horário marcado para atendimento",
+      "translationPt": "Consulta (agendada com profissional de saúde)", "level": { "id": "2", "name": "Intermediário" },
+      "categories": [{ "id": "7", "name": "Saúde" }],
+      "hints": ["My dental ___ is at two tomorrow."]
+    },
+    {
+      "senseId": "429", "spelling": "recover", "meaning": "recuperar a saúde após doença",
+      "translationPt": "Recuperar-se (de uma doença)", "level": { "id": "2", "name": "Intermediário" },
+      "categories": [{ "id": "7", "name": "Saúde" }],
+      "hints": ["It took her a week to ___ from the flu."]
+    },
+    {
+      "senseId": "430", "spelling": "blood pressure", "meaning": "pressão exercida pelo sangue nas artérias",
+      "translationPt": "Pressão arterial", "level": { "id": "3", "name": "Avançado" },
+      "categories": [{ "id": "7", "name": "Saúde" }],
+      "hints": ["The nurse measured my ___ using a cuff."]
+    },
+    {
+      "senseId": "431", "spelling": "brush", "meaning": "escovar os dentes com uma escova",
+      "translationPt": "Escovar (os dentes)", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "1", "name": "Cotidiano" }],
+      "hints": ["I ___ my teeth after breakfast."]
+    },
+    {
+      "senseId": "432", "spelling": "laundry", "meaning": "roupa a ser lavada ou já lavada",
+      "translationPt": "Roupa para lavar", "level": { "id": "2", "name": "Intermediário" },
+      "categories": [{ "id": "1", "name": "Cotidiano" }],
+      "hints": ["Put the dirty ___ in the basket."]
+    },
+    {
+      "senseId": "433", "spelling": "tidy up", "meaning": "colocar um ambiente em ordem",
+      "translationPt": "Arrumar (um ambiente)", "level": { "id": "2", "name": "Intermediário" },
+      "categories": [{ "id": "1", "name": "Cotidiano" }],
+      "hints": ["Please ___ the living room before our guests arrive."]
+    },
+    {
+      "senseId": "434", "spelling": "turn off", "meaning": "desligar um aparelho ou fonte de energia",
+      "translationPt": "Desligar (um aparelho)", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "1", "name": "Cotidiano" }],
+      "hints": ["Remember to ___ the fan before you leave."]
+    },
+    {
+      "senseId": "435", "spelling": "alarm", "meaning": "alarme programado para despertar",
+      "translationPt": "Alarme (do despertador)", "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "1", "name": "Cotidiano" }],
+      "hints": ["I set my ___ for six in the morning."]
+    },
+    {
+      "senseId": "436", "spelling": "run errands", "meaning": "sair para resolver tarefas práticas",
+      "translationPt": "Sair para resolver afazeres", "level": { "id": "3", "name": "Avançado" },
+      "categories": [{ "id": "1", "name": "Cotidiano" }],
+      "hints": ["I need to ___ this afternoon, including picking up a parcel."]
+    }
+  ]
+}
