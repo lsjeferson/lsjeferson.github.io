@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "cidade",
+  "version": 1,
+  "senses": [
+    {
+      "senseId": "303", "spelling": "street", "meaning": "via urbana", "translationPt": "Rua (via urbana)",
+      "level": { "id": "1", "name": "Básico" },
+      "categories": [{ "id": "1", "name": "Cotidiano" }],
+      "hints": ["Look both ways before you cross the ___."]
+    }
+  ]
+}
