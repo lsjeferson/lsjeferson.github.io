@@ -1,0 +1,52 @@
+Inglês falado · Piloto v1
+
+Este aviso acompanha ingles-falado-piloto-v1.json e
+ingles-falado-piloto-v1-rastreabilidade.tsv no GitHub Pages.
+As 100 acepções editoriais e a tabela de rastreabilidade são disponibilizadas
+sob Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+O lote seleciona lemas, associa traduções em português do Brasil ao sentido
+escolhido e acrescenta categorias, enunciados e exemplos próprios.
+
+The New General Service List 1.2 — Charles Browne, Brent Culligan e Joseph
+Phillips. The New General Service List – Spoken 1.2 — Charles Browne e Brent
+Culligan. Ambas as fontes usam CC BY-SA 4.0. A tabela extrai um subconjunto
+dos lemas e reúne seus rankings oficiais.
+https://www.newgeneralservicelist.com/new-general-service-list
+https://www.newgeneralservicelist.com/s/NGSL_12_stats.csv
+https://www.newgeneralservicelist.com/ngsl-spoken
+https://www.newgeneralservicelist.com/s/NGSL-Spoken_12_stats.csv
+
+OpenWordNet-PT — Alexandre Rademaker, Livy Real, Valeria de Paiva e
+colaboradores. Dados consultados via Open Multilingual Wordnet, de Francis
+Bond e Ryan Foster (Linking and extending an open multilingual wordnet, 2013).
+A fonte usa CC BY-SA 3.0 Unported. A adaptação seleciona equivalentes em
+português do Brasil e os contextualiza em enunciados próprios. A revisão
+consultou os dados lusófonos do OMW, que incluem contribuições do Wiktionary.
+https://github.com/own-pt/openWordnet-PT
+https://github.com/omwn/omw-data/tree/main/wns/por
+https://github.com/omwn/omw-data/blob/main/wns/por/LICENSE
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Princeton WordNet 3.0 — © 2006 Princeton University. Utilizado para confirmar
+as acepções em inglês e como evidência complementar de frequência por
+acepção em textos anotados. A tabela indica o synset compartilhado com o
+OpenWordNet-PT. Os rankings do NGSL Spoken medem a frequência dos lemas.
+https://wordnet.princeton.edu/license-and-commercial-use
+https://wordnet.princeton.edu/documentation/senseidx5wn
+
+Oxford 3000/5000 e Cambridge Dictionary foram consultados como referências
+pedagógicas e linguísticas. O lote inclui exemplos próprios e os níveis
+atribuídos às acepções selecionadas. A classificação de seem como B1 segue
+a acepção indicada no Cambridge Dictionary.
+https://www.oxfordlearnersdictionaries.com/us/wordlists/oxford3000-5000
+https://www.oxfordlearnersdictionaries.com/legal-notice.html
+https://dictionary.cambridge.org/us/dictionary/english-portuguese/seem
+https://dictionary.cambridge.org/us/dictionary/english-portuguese/health
+https://dictionary.cambridge.org/dictionary/english-portuguese/start
+https://dictionary.cambridge.org/us/dictionary/learner-english/ask
+https://dictionary.cambridge.org/us/dictionary/english-portuguese/question
+https://dictionary.cambridge.org/dictionary/english-portuguese/make
+https://dictionary.cambridge.org/dictionary/english-portuguese/call
+https://dictionary.cambridge.org/dictionary/english-portuguese/fire?q=fire_1

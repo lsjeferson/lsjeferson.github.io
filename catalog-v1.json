@@ -2,8 +2,29 @@
   "schema": 1,
   "version": 1,
   "packages": [
-    { "id": "casa", "version": 1, "title": "Em casa" },
-    { "id": "cidade", "version": 1, "title": "Na cidade" },
-    { "id": "pratica", "version": 1, "title": "Prática variada" }
+    {
+      "id": "casa",
+      "version": 1,
+      "title": "Em casa",
+      "sha256": "c9ff6f881a9749370c60ac46cac25601bd8ba57cf983835cc18e52b9324229fd"
+    },
+    {
+      "id": "cidade",
+      "version": 1,
+      "title": "Na cidade",
+      "sha256": "2ec9f7266fa70ff2f04432c283bd410063bd8b1fdc0745bd8e32646df6dfaa92"
+    },
+    {
+      "id": "pratica",
+      "version": 1,
+      "title": "Prática variada",
+      "sha256": "d74da150e9410b6942266e9728fb9dd7f33d5939623ef7936cdf32f7be6c735a"
+    },
+    {
+      "id": "ingles-falado-piloto",
+      "version": 1,
+      "title": "Ingl?s falado ? Piloto",
+      "sha256": "5c9a4990274db350cfa3be5b25a91fc70379640b5874fc49db1c27f61ef6bfdc"
+    }
   ]
 }
