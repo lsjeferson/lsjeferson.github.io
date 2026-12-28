@@ -1,0 +1,957 @@
+{
+  "schema": 1,
+  "id": "ingles-cotidiano-lote-003-03",
+  "version": 1,
+  "senses": [
+    {
+      "senseId": "1479",
+      "spelling": "activity",
+      "translationPt": "Atividade, algo que alguém faz",
+      "meaning": "atividade, algo que alguém faz",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Swimming is my favorite ___ on hot days."
+      ]
+    },
+    {
+      "senseId": "1480",
+      "spelling": "event",
+      "translationPt": "Evento, acontecimento em um lugar e horário",
+      "meaning": "evento, acontecimento em um lugar e horário",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The library is holding a free ___ on Saturday."
+      ]
+    },
+    {
+      "senseId": "1481",
+      "spelling": "condition",
+      "translationPt": "Estado de conservação ou funcionamento",
+      "meaning": "estado de conservação ou funcionamento",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The old bike was still in good ___."
+      ]
+    },
+    {
+      "senseId": "1482",
+      "spelling": "model",
+      "translationPt": "Modelo, versão específica de um produto",
+      "meaning": "modelo, versão específica de um produto",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "This ___ has a bigger screen and weighs less."
+      ]
+    },
+    {
+      "senseId": "1483",
+      "spelling": "organization",
+      "translationPt": "Organização, grupo que trabalha por um objetivo",
+      "meaning": "organização, grupo que trabalha por um objetivo",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "She volunteers for an ___ that delivers meals."
+      ]
+    },
+    {
+      "senseId": "1484",
+      "spelling": "industry",
+      "translationPt": "Setor industrial ou econômico",
+      "meaning": "setor industrial ou econômico",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "He worked in the film ___ for ten years."
+      ]
+    },
+    {
+      "senseId": "1485",
+      "spelling": "likely",
+      "translationPt": "Provável, com boa chance de acontecer",
+      "meaning": "provável, com boa chance de acontecer",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Rain is ___ later this afternoon."
+      ]
+    },
+    {
+      "senseId": "1486",
+      "spelling": "data",
+      "translationPt": "Dados usados para analisar algo",
+      "meaning": "dados usados para analisar algo",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "We need more ___ before we change the schedule."
+      ]
+    },
+    {
+      "senseId": "1487",
+      "spelling": "performance",
+      "translationPt": "Apresentação musical ou teatral",
+      "meaning": "apresentação musical ou teatral",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Their first ___ at the theater sold out."
+      ]
+    },
+    {
+      "senseId": "1488",
+      "spelling": "society",
+      "translationPt": "Sociedade, grupo humano com organização própria",
+      "meaning": "sociedade, grupo humano com organização própria",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Libraries have an important role in ___."
+      ]
+    },
+    {
+      "senseId": "1489",
+      "spelling": "technology",
+      "translationPt": "Tecnologia, aplicação prática da ciência",
+      "meaning": "tecnologia, aplicação prática da ciência",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "New ___ helps farmers use less water."
+      ]
+    },
+    {
+      "senseId": "1490",
+      "spelling": "culture",
+      "translationPt": "Cultura, valores e conhecimentos compartilhados por um povo",
+      "meaning": "cultura, valores e conhecimentos compartilhados por um povo",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Food and music are important parts of our ___."
+      ]
+    },
+    {
+      "senseId": "1491",
+      "spelling": "total",
+      "translationPt": "Total, soma de todos os valores",
+      "meaning": "total, soma de todos os valores",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The ___ came to forty dollars."
+      ]
+    },
+    {
+      "senseId": "1492",
+      "spelling": "material",
+      "translationPt": "Material de que um objeto é feito",
+      "meaning": "material de que um objeto é feito",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "What ___ is this bag made of?"
+      ]
+    },
+    {
+      "senseId": "1493",
+      "spelling": "limit",
+      "translationPt": "Limite, máximo permitido ou possível",
+      "meaning": "limite, máximo permitido ou possível",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "2",
+          "name": "Viagens"
+        }
+      ],
+      "hints": [
+        "There's a weight ___ for bags on this flight."
+      ]
+    },
+    {
+      "senseId": "1494",
+      "spelling": "due",
+      "translationPt": "Com vencimento marcado, a pagar",
+      "meaning": "com vencimento marcado, a pagar",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The first payment is ___ on Friday."
+      ]
+    },
+    {
+      "senseId": "1495",
+      "spelling": "complete",
+      "translationPt": "Completo, com todas as partes necessárias",
+      "meaning": "completo, com todas as partes necessárias",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Is this set ___, or is a piece missing?"
+      ]
+    },
+    {
+      "senseId": "1496",
+      "spelling": "lie",
+      "translationPt": "Mentira, afirmação contrária à verdade",
+      "meaning": "mentira, afirmação contrária à verdade",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "He said he'd paid, but that was a ___."
+      ]
+    },
+    {
+      "senseId": "1497",
+      "spelling": "reduce",
+      "translationPt": "Reduzir, fazer diminuir",
+      "meaning": "reduzir, fazer diminuir",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Taking the bus could ___ our travel costs."
+      ]
+    },
+    {
+      "senseId": "1498",
+      "spelling": "personal",
+      "translationPt": "Pessoal, particular de alguém",
+      "meaning": "pessoal, particular de alguém",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Please don't share my ___ phone number."
+      ]
+    },
+    {
+      "senseId": "1499",
+      "spelling": "ground",
+      "translationPt": "Chão, superfície firme da terra",
+      "meaning": "chão, superfície firme da terra",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "6",
+          "name": "Natureza"
+        }
+      ],
+      "hints": [
+        "Put a blanket on the ___ before you sit down."
+      ]
+    },
+    {
+      "senseId": "1500",
+      "spelling": "current",
+      "translationPt": "Atual, pertencente ao momento presente",
+      "meaning": "atual, pertencente ao momento presente",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Is this your ___ address?"
+      ]
+    },
+    {
+      "senseId": "1501",
+      "spelling": "century",
+      "translationPt": "Século, período de cem anos",
+      "meaning": "século, período de cem anos",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The school opened more than a ___ ago."
+      ]
+    },
+    {
+      "senseId": "1502",
+      "spelling": "exist",
+      "translationPt": "Existir, ter existência",
+      "meaning": "existir, ter existência",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Do any of those old shops still ___?"
+      ]
+    },
+    {
+      "senseId": "1503",
+      "spelling": "similar",
+      "translationPt": "Parecido, com características em comum",
+      "meaning": "parecido, com características em comum",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The two bags look ___, but mine has a red tag."
+      ]
+    },
+    {
+      "senseId": "1504",
+      "spelling": "leader",
+      "translationPt": "Líder, pessoa que orienta um grupo",
+      "meaning": "líder, pessoa que orienta um grupo",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "Each group chose a ___ for the project."
+      ]
+    },
+    {
+      "senseId": "1505",
+      "spelling": "sport",
+      "translationPt": "Esporte, atividade que exige esforço ou habilidade física",
+      "meaning": "esporte, atividade que exige esforço ou habilidade física",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "7",
+          "name": "Saúde"
+        }
+      ],
+      "hints": [
+        "Tennis is a ___ you can play at any age."
+      ]
+    },
+    {
+      "senseId": "1506",
+      "spelling": "prepare",
+      "translationPt": "Preparar algo, deixá-lo pronto para uso",
+      "meaning": "preparar algo, deixá-lo pronto para uso",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "4",
+          "name": "Alimentação"
+        }
+      ],
+      "hints": [
+        "Please ___ the ingredients before you turn on the stove."
+      ]
+    },
+    {
+      "senseId": "1507",
+      "spelling": "voice",
+      "translationPt": "Voz, som emitido ao falar ou cantar",
+      "meaning": "voz, som emitido ao falar ou cantar",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "I heard a familiar ___ behind me."
+      ]
+    },
+    {
+      "senseId": "1508",
+      "spelling": "compare",
+      "translationPt": "Comparar, examinar semelhanças e diferenças",
+      "meaning": "comparar, examinar semelhanças e diferenças",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Let's ___ the prices before we book."
+      ]
+    },
+    {
+      "senseId": "1509",
+      "spelling": "court",
+      "translationPt": "Tribunal de justiça",
+      "meaning": "tribunal de justiça",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The witness spoke in ___ on Monday."
+      ]
+    },
+    {
+      "senseId": "1510",
+      "spelling": "poor",
+      "translationPt": "Pobre, com poucos recursos financeiros",
+      "meaning": "pobre, com poucos recursos financeiros",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "They grew up in a ___ family with very little money."
+      ]
+    },
+    {
+      "senseId": "1511",
+      "spelling": "knowledge",
+      "translationPt": "Conhecimento adquirido",
+      "meaning": "conhecimento adquirido",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Her ___ of local plants helped us find the trail."
+      ]
+    },
+    {
+      "senseId": "1512",
+      "spelling": "employee",
+      "translationPt": "Funcionário contratado",
+      "meaning": "funcionário contratado",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "Each ___ gets a locker near the entrance."
+      ]
+    },
+    {
+      "senseId": "1513",
+      "spelling": "manage",
+      "translationPt": "Gerenciar, administrar algo",
+      "meaning": "gerenciar, administrar algo",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "He helps ___ a small clothing store."
+      ]
+    },
+    {
+      "senseId": "1514",
+      "spelling": "bank",
+      "translationPt": "Banco, instituição financeira",
+      "meaning": "banco, instituição financeira",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "I'll stop at the ___ to deposit a check."
+      ]
+    },
+    {
+      "senseId": "1515",
+      "spelling": "article",
+      "translationPt": "Artigo, texto independente de uma publicação",
+      "meaning": "artigo, texto independente de uma publicação",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "I read an ___ about train travel in the local paper."
+      ]
+    },
+    {
+      "senseId": "1516",
+      "spelling": "fast",
+      "translationPt": "Rápido, que se move a grande velocidade",
+      "meaning": "rápido, que se move a grande velocidade",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "2",
+          "name": "Viagens"
+        }
+      ],
+      "hints": [
+        "We caught a ___ train that made only two stops."
+      ]
+    },
+    {
+      "senseId": "1517",
+      "spelling": "feature",
+      "translationPt": "Característica marcante de algo",
+      "meaning": "característica marcante de algo",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "My favorite ___ of this oven is the timer."
+      ]
+    },
+    {
+      "senseId": "1518",
+      "spelling": "recently",
+      "translationPt": "Recentemente, há pouco tempo",
+      "meaning": "recentemente, há pouco tempo",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "They moved here ___ and are still unpacking."
+      ]
+    },
+    {
+      "senseId": "1519",
+      "spelling": "official",
+      "translationPt": "Oficial, autorizado por quem tem autoridade",
+      "meaning": "oficial, autorizado por quem tem autoridade",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Use the ___ website to apply for a passport."
+      ]
+    },
+    {
+      "senseId": "1520",
+      "spelling": "financial",
+      "translationPt": "Financeiro, relativo a dinheiro e finanças",
+      "meaning": "financeiro, relativo a dinheiro e finanças",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "We asked for ___ advice before buying a house."
+      ]
+    },
+    {
+      "senseId": "1521",
+      "spelling": "art",
+      "translationPt": "Arte, obras produzidas pela criatividade humana",
+      "meaning": "arte, obras produzidas pela criatividade humana",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The café displays ___ by local painters."
+      ]
+    },
+    {
+      "senseId": "1522",
+      "spelling": "private",
+      "translationPt": "Privado, restrito a determinadas pessoas",
+      "meaning": "privado, restrito a determinadas pessoas",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "That garden is ___ and the gate stays locked."
+      ]
+    },
+    {
+      "senseId": "1523",
+      "spelling": "opinion",
+      "translationPt": "Opinião, julgamento pessoal",
+      "meaning": "opinião, julgamento pessoal",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "What's your ___ of the new bus route?"
+      ]
+    },
+    {
+      "senseId": "1524",
+      "spelling": "key",
+      "translationPt": "Chave que abre uma fechadura",
+      "meaning": "chave que abre uma fechadura",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "I keep a spare ___ for the front door."
+      ]
+    },
+    {
+      "senseId": "1525",
+      "spelling": "inside",
+      "translationPt": "Dentro, no interior",
+      "meaning": "dentro, no interior",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "It's cold outside, so let's wait ___."
+      ]
+    },
+    {
+      "senseId": "1526",
+      "spelling": "international",
+      "translationPt": "Internacional, que envolve mais de um país",
+      "meaning": "internacional, que envolve mais de um país",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "2",
+          "name": "Viagens"
+        }
+      ],
+      "hints": [
+        "The airport added a new ___ route."
+      ]
+    },
+    {
+      "senseId": "1527",
+      "spelling": "plant",
+      "translationPt": "Planta, organismo vegetal",
+      "meaning": "planta, organismo vegetal",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "6",
+          "name": "Natureza"
+        }
+      ],
+      "hints": [
+        "Move the ___ closer to the window so it gets more light."
+      ]
+    },
+    {
+      "senseId": "1528",
+      "spelling": "paint",
+      "translationPt": "Tinta usada para cobrir uma superfície",
+      "meaning": "tinta usada para cobrir uma superfície",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "We need more ___ to finish the kitchen wall."
+      ]
+    }
+  ]
+}

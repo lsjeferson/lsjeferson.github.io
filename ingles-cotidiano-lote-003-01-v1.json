@@ -1,0 +1,957 @@
+{
+  "schema": 1,
+  "id": "ingles-cotidiano-lote-003-01",
+  "version": 1,
+  "senses": [
+    {
+      "senseId": "1379",
+      "spelling": "now",
+      "translationPt": "Agora (neste momento)",
+      "meaning": "agora (neste momento)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The bus is outside ___. Are you ready?"
+      ]
+    },
+    {
+      "senseId": "1380",
+      "spelling": "kind",
+      "translationPt": "Gentil (atencioso com alguém)",
+      "meaning": "gentil (atencioso com alguém)",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "It was ___ of you to offer your seat to my grandmother."
+      ]
+    },
+    {
+      "senseId": "1381",
+      "spelling": "bit",
+      "translationPt": "Um pouco, pequena quantidade",
+      "meaning": "um pouco, pequena quantidade",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "4",
+          "name": "Alimentação"
+        }
+      ],
+      "hints": [
+        "Add a ___ of flour if the dough sticks to your hands."
+      ]
+    },
+    {
+      "senseId": "1382",
+      "spelling": "point",
+      "translationPt": "Ponto (posição geométrica)",
+      "meaning": "ponto (posição geométrica)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "Mark the ___ where the two lines cross."
+      ]
+    },
+    {
+      "senseId": "1383",
+      "spelling": "after",
+      "translationPt": "Depois (em momento posterior)",
+      "meaning": "depois (em momento posterior)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "We ate at seven and went for a walk soon ___."
+      ]
+    },
+    {
+      "senseId": "1384",
+      "spelling": "away",
+      "translationPt": "Para longe (afastando-se)",
+      "meaning": "para longe (afastando-se)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Please step ___ from the closing doors."
+      ]
+    },
+    {
+      "senseId": "1385",
+      "spelling": "pound",
+      "translationPt": "Libra esterlina (moeda britânica)",
+      "meaning": "libra esterlina (moeda britânica)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "2",
+          "name": "Viagens"
+        }
+      ],
+      "hints": [
+        "It costs one ___ to use the locker."
+      ]
+    },
+    {
+      "senseId": "1386",
+      "spelling": "issue",
+      "translationPt": "Edição (número de uma revista)",
+      "meaning": "edição (número de uma revista)",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The April ___ has a story about small gardens."
+      ]
+    },
+    {
+      "senseId": "1387",
+      "spelling": "area",
+      "translationPt": "Área (parte de uma região)",
+      "meaning": "área (parte de uma região)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "2",
+          "name": "Viagens"
+        }
+      ],
+      "hints": [
+        "We stayed in a quiet ___ near the harbor."
+      ]
+    },
+    {
+      "senseId": "1388",
+      "spelling": "suppose",
+      "translationPt": "Supor (apresentar uma hipótese)",
+      "meaning": "supor (apresentar uma hipótese)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Let's ___ the shop is closed. Where else can we buy milk?"
+      ]
+    },
+    {
+      "senseId": "1389",
+      "spelling": "idea",
+      "translationPt": "Ideia (pensamento que ocorre)",
+      "meaning": "ideia (pensamento que ocorre)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "An ___ for the poster came to me on the bus."
+      ]
+    },
+    {
+      "senseId": "1390",
+      "spelling": "able",
+      "translationPt": "Capaz (ter condições de fazer algo)",
+      "meaning": "capaz (ter condições de fazer algo)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Will you be ___ to carry both bags upstairs?"
+      ]
+    },
+    {
+      "senseId": "1391",
+      "spelling": "item",
+      "translationPt": "Item (elemento de uma lista)",
+      "meaning": "item (elemento de uma lista)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Check off each ___ as you pack it."
+      ]
+    },
+    {
+      "senseId": "1392",
+      "spelling": "side",
+      "translationPt": "Lado (face de um objeto)",
+      "meaning": "lado (face de um objeto)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The handle is on one ___ of the box."
+      ]
+    },
+    {
+      "senseId": "1393",
+      "spelling": "ever",
+      "translationPt": "Alguma vez (em qualquer momento)",
+      "meaning": "alguma vez (em qualquer momento)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Have you ___ seen snow?"
+      ]
+    },
+    {
+      "senseId": "1394",
+      "spelling": "important",
+      "translationPt": "Importante (de grande relevância)",
+      "meaning": "importante (de grande relevância)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "It is ___ to keep a copy of the house keys."
+      ]
+    },
+    {
+      "senseId": "1395",
+      "spelling": "turn",
+      "translationPt": "Vez (a oportunidade de cada jogador)",
+      "meaning": "vez (a oportunidade de cada jogador)",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Wait for your ___ before you roll the dice."
+      ]
+    },
+    {
+      "senseId": "1396",
+      "spelling": "term",
+      "translationPt": "Termo (palavra usada num assunto específico)",
+      "meaning": "termo (palavra usada num assunto específico)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "The coach explained a new ___ used in tennis."
+      ]
+    },
+    {
+      "senseId": "1397",
+      "spelling": "life",
+      "translationPt": "Vida (trajetória de uma pessoa)",
+      "meaning": "vida (trajetória de uma pessoa)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "She spent most of her ___ in a seaside town."
+      ]
+    },
+    {
+      "senseId": "1398",
+      "spelling": "far",
+      "translationPt": "Distante (longe no espaço)",
+      "meaning": "distante (longe no espaço)",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "2",
+          "name": "Viagens"
+        }
+      ],
+      "hints": [
+        "The campsite is ___ from the main road."
+      ]
+    },
+    {
+      "senseId": "1399",
+      "spelling": "set",
+      "translationPt": "Jogo de peças do mesmo tipo feitas para uso conjunto",
+      "meaning": "jogo de peças do mesmo tipo feitas para uso conjunto",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "We bought a ___ of matching cups."
+      ]
+    },
+    {
+      "senseId": "1400",
+      "spelling": "case",
+      "translationPt": "Caso (ocorrência individual)",
+      "meaning": "caso (ocorrência individual)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "7",
+          "name": "Saúde"
+        }
+      ],
+      "hints": [
+        "The clinic reported another ___ of flu this week."
+      ]
+    },
+    {
+      "senseId": "1401",
+      "spelling": "second",
+      "translationPt": "Segundo (um sessenta avos de minuto)",
+      "meaning": "segundo (um sessenta avos de minuto)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Press the button for one ___ and then let go."
+      ]
+    },
+    {
+      "senseId": "1402",
+      "spelling": "mind",
+      "translationPt": "Mente (onde se formam pensamentos)",
+      "meaning": "mente (onde se formam pensamentos)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "I closed my eyes to quiet my ___ before the interview."
+      ]
+    },
+    {
+      "senseId": "1403",
+      "spelling": "guy",
+      "translationPt": "Cara (homem; informal)",
+      "meaning": "cara (homem; informal)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The ___ at the bike shop fixed my wheel."
+      ]
+    },
+    {
+      "senseId": "1404",
+      "spelling": "couple",
+      "translationPt": "Casal (duas pessoas em uma relação)",
+      "meaning": "casal (duas pessoas em uma relação)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "A ___ from our building got married on Saturday."
+      ]
+    },
+    {
+      "senseId": "1405",
+      "spelling": "group",
+      "translationPt": "Grupo de pessoas reunidas por uma atividade ou interesse",
+      "meaning": "grupo de pessoas reunidas por uma atividade ou interesse",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "A ___ of cyclists stopped outside the bakery."
+      ]
+    },
+    {
+      "senseId": "1406",
+      "spelling": "together",
+      "translationPt": "Juntos (na companhia uns dos outros)",
+      "meaning": "juntos (na companhia uns dos outros)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The neighbors eat lunch ___ on Sundays."
+      ]
+    },
+    {
+      "senseId": "1407",
+      "spelling": "high",
+      "translationPt": "Alto (de grande altura)",
+      "meaning": "alto (de grande altura)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The shelf is too ___ for the children to reach."
+      ]
+    },
+    {
+      "senseId": "1408",
+      "spelling": "build",
+      "translationPt": "Construir (montar com materiais)",
+      "meaning": "construir (montar com materiais)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "They want to ___ a bench beside the pond."
+      ]
+    },
+    {
+      "senseId": "1409",
+      "spelling": "obviously",
+      "translationPt": "Obviamente (de modo evidente)",
+      "meaning": "obviamente (de modo evidente)",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The door is wide open, so it is ___ not locked."
+      ]
+    },
+    {
+      "senseId": "1410",
+      "spelling": "reason",
+      "translationPt": "Motivo (razão para uma decisão)",
+      "meaning": "motivo (razão para uma decisão)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "What was the ___ for leaving so early?"
+      ]
+    },
+    {
+      "senseId": "1411",
+      "spelling": "yet",
+      "translationPt": "Ainda (em frase negativa, até agora)",
+      "meaning": "ainda (em frase negativa, até agora)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The bread isn't ready ___."
+      ]
+    },
+    {
+      "senseId": "1412",
+      "spelling": "either",
+      "translationPt": "Também não (em resposta negativa)",
+      "meaning": "também não (em resposta negativa)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "I don't have a spare umbrella ___."
+      ]
+    },
+    {
+      "senseId": "1413",
+      "spelling": "already",
+      "translationPt": "Já, antes do momento em questão",
+      "meaning": "já, antes do momento em questão",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "I have ___ packed the bag, so we can go."
+      ]
+    },
+    {
+      "senseId": "1414",
+      "spelling": "person",
+      "translationPt": "Pessoa (ser humano individual)",
+      "meaning": "pessoa (ser humano individual)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Only one ___ can fit in the lift with the boxes."
+      ]
+    },
+    {
+      "senseId": "1415",
+      "spelling": "once",
+      "translationPt": "Uma vez (em uma ocasião)",
+      "meaning": "uma vez (em uma ocasião)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "I have only been there ___."
+      ]
+    },
+    {
+      "senseId": "1416",
+      "spelling": "deal",
+      "translationPt": "Negócio (transação de compra ou venda)",
+      "meaning": "negócio (transação de compra ou venda)",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "The bike shop made a ___ with a local supplier."
+      ]
+    },
+    {
+      "senseId": "1417",
+      "spelling": "report",
+      "translationPt": "Relatório (documento com resultados)",
+      "meaning": "relatório (documento com resultados)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "The manager sent a short ___ on last month's sales."
+      ]
+    },
+    {
+      "senseId": "1418",
+      "spelling": "example",
+      "translationPt": "Exemplo (caso que ilustra uma ideia)",
+      "meaning": "exemplo (caso que ilustra uma ideia)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Can you give me an ___ of a word with two meanings?"
+      ]
+    },
+    {
+      "senseId": "1419",
+      "spelling": "clear",
+      "translationPt": "Desobstruir (retirar o que bloqueia)",
+      "meaning": "desobstruir (retirar o que bloqueia)",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "We need to ___ the path before we can use it again."
+      ]
+    },
+    {
+      "senseId": "1420",
+      "spelling": "service",
+      "translationPt": "Serviço (atividade prestada a alguém)",
+      "meaning": "serviço (atividade prestada a alguém)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "The shop offers a repair ___ for old radios."
+      ]
+    },
+    {
+      "senseId": "1421",
+      "spelling": "parent",
+      "translationPt": "Pai ou mãe (de uma criança)",
+      "meaning": "pai ou mãe (de uma criança)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Each child came with a ___ to the meeting."
+      ]
+    },
+    {
+      "senseId": "1422",
+      "spelling": "break",
+      "translationPt": "Pausa (interrupção breve)",
+      "meaning": "pausa (interrupção breve)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "We took a short ___ between the two meetings."
+      ]
+    },
+    {
+      "senseId": "1423",
+      "spelling": "hold",
+      "translationPt": "Segurar (com as mãos)",
+      "meaning": "segurar (com as mãos)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Could you ___ the bag while I open the door?"
+      ]
+    },
+    {
+      "senseId": "1424",
+      "spelling": "become",
+      "translationPt": "Ficar (passar a um estado)",
+      "meaning": "ficar (passar a um estado)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The room will ___ warmer once we close the windows."
+      ]
+    },
+    {
+      "senseId": "1425",
+      "spelling": "class",
+      "translationPt": "Turma (grupo de alunos)",
+      "meaning": "turma (grupo de alunos)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Our ___ is collecting books for the school library."
+      ]
+    },
+    {
+      "senseId": "1426",
+      "spelling": "world",
+      "translationPt": "Mundo (planeta Terra)",
+      "meaning": "mundo (planeta terra)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "6",
+          "name": "Natureza"
+        }
+      ],
+      "hints": [
+        "People around the ___ watched the eclipse."
+      ]
+    },
+    {
+      "senseId": "1427",
+      "spelling": "finish",
+      "translationPt": "Terminar (chegar ao fim de uma tarefa)",
+      "meaning": "terminar (chegar ao fim de uma tarefa)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "I need to ___ this report before lunch."
+      ]
+    },
+    {
+      "senseId": "1428",
+      "spelling": "expect",
+      "translationPt": "Esperar (achar provável)",
+      "meaning": "esperar (achar provável)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "We ___ the train to arrive a little late."
+      ]
+    }
+  ]
+}

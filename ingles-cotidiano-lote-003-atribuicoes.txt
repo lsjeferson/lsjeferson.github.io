@@ -1,0 +1,42 @@
+Inglês cotidiano · Lote 003 v1
+
+Os cinco pacotes publicados e a tabela de rastreabilidade são
+disponibilizados sob Creative Commons Atribuição-CompartilhaIgual 4.0
+Internacional.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+A curadoria seleciona lemas e sentidos, adapta equivalentes para o
+português brasileiro e acrescenta categorias, enunciados e exemplos
+originais. A tabela identifica as fontes de verificação por acepção.
+
+NGSL 1.2 — Charles Browne, Brent Culligan e Joseph Phillips.
+NGSL Spoken 1.2 — Charles Browne e Brent Culligan.
+Licença das listas: CC BY-SA 4.0. Os rankings selecionados foram
+reunidos na tabela e medem a frequência de lemas.
+https://www.newgeneralservicelist.com/new-general-service-list
+https://www.newgeneralservicelist.com/ngsl-spoken
+
+OpenWordNet-PT — Alexandre Rademaker, Livy Real, Valeria de Paiva
+e colaboradores, via Open Multilingual Wordnet, de Francis Bond e
+Ryan Foster. Fonte sob CC BY-SA 3.0 Unported. Equivalentes selecionados
+e adaptados ao contexto das pistas.
+https://github.com/own-pt/openWordnet-PT
+https://github.com/omwn/omw-data/blob/main/wns/por/LICENSE
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Princeton WordNet 3.0 — © 2006 Princeton University. Consultado por
+identificador de synset e contagem anotada por sentido. As definições
+e os exemplos do corpus não fazem parte dos pacotes.
+https://wordnet.princeton.edu/license-and-commercial-use
+https://wordnet.princeton.edu/documentation/senseidx5wn
+
+Oxford 3000/5000 e Cambridge foram usados como referências pedagógicas
+e bilíngues. O lote não reproduz listas, definições ou exemplos dessas
+referências.
+https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000.html
+https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf
+https://dictionary.cambridge.org/
+
+Rastreabilidade:
+ingles-cotidiano-lote-001-rastreabilidade.tsv
+ingles-cotidiano-lote-002-rastreabilidade.tsv
