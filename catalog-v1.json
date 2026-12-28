@@ -25,6 +25,42 @@
       "version": 1,
       "title": "Inglês falado · Piloto",
       "sha256": "5c9a4990274db350cfa3be5b25a91fc70379640b5874fc49db1c27f61ef6bfdc"
+    },
+    {
+      "id": "ingles-cotidiano-lote-001",
+      "version": 1,
+      "title": "Inglês cotidiano · Lote 001",
+      "sha256": "18038b6cbc0bd560e4600c94170365a731f5b3f36d20d82a0df79cc9daa9fe1b"
+    },
+    {
+      "id": "ingles-cotidiano-lote-002-01",
+      "version": 1,
+      "title": "Inglês cotidiano · Lote 002 · Parte 01",
+      "sha256": "ed961f5d4d70ca264893101f1af14bbb8665f6e5db29b4cdaa8feff81b4296ae"
+    },
+    {
+      "id": "ingles-cotidiano-lote-002-02",
+      "version": 1,
+      "title": "Inglês cotidiano · Lote 002 · Parte 02",
+      "sha256": "4aa2756cea79ebaf91e6ab7ab9567ff532e791f7ba2a0d665fe76327de77b1f4"
+    },
+    {
+      "id": "ingles-cotidiano-lote-002-03",
+      "version": 1,
+      "title": "Inglês cotidiano · Lote 002 · Parte 03",
+      "sha256": "5eec2808a007e75110d9ec42f160998e43bddacd06bf9e4a94237a23c201585a"
+    },
+    {
+      "id": "ingles-cotidiano-lote-002-04",
+      "version": 1,
+      "title": "Inglês cotidiano · Lote 002 · Parte 04",
+      "sha256": "4c2d230e79069c4ca2530a6e93ea6e2d9f136e3543b5dda5b79cc796233d72bc"
+    },
+    {
+      "id": "ingles-cotidiano-lote-002-05",
+      "version": 1,
+      "title": "Inglês cotidiano · Lote 002 · Parte 05",
+      "sha256": "27a6a9f12f091035a7bf6eb5c1f3da118610e11e7d5341cb5f9aa5b3ba07f531"
     }
   ]
 }

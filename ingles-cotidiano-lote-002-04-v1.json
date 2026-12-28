@@ -1,0 +1,957 @@
+{
+  "schema": 1,
+  "id": "ingles-cotidiano-lote-002-04",
+  "version": 1,
+  "senses": [
+    {
+      "senseId": "1279",
+      "spelling": "dinner",
+      "translationPt": "Jantar (refeição da noite)",
+      "meaning": "jantar (refeição da noite)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "4",
+          "name": "Alimentação"
+        }
+      ],
+      "hints": [
+        "We had ___ on the balcony after sunset."
+      ]
+    },
+    {
+      "senseId": "1280",
+      "spelling": "sister",
+      "translationPt": "Irmã",
+      "meaning": "irmã",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "My ___ lives two streets away from me."
+      ]
+    },
+    {
+      "senseId": "1281",
+      "spelling": "noise",
+      "translationPt": "Barulho (som indesejado ou incômodo)",
+      "meaning": "barulho (som indesejado ou incômodo)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The ___ from the faulty fan kept me awake."
+      ]
+    },
+    {
+      "senseId": "1282",
+      "spelling": "accept",
+      "translationPt": "Aceitar (receber de boa vontade)",
+      "meaning": "aceitar (receber de boa vontade)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "She decided to ___ the invitation."
+      ]
+    },
+    {
+      "senseId": "1283",
+      "spelling": "police",
+      "translationPt": "Polícia (corporação)",
+      "meaning": "polícia (corporação)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "They called the ___ after finding the broken window."
+      ]
+    },
+    {
+      "senseId": "1284",
+      "spelling": "travel",
+      "translationPt": "Viagens (atividade de viajar)",
+      "meaning": "viagens (atividade de viajar)",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "2",
+          "name": "Viagens"
+        }
+      ],
+      "hints": [
+        "Air ___ is expensive during the school holidays."
+      ]
+    },
+    {
+      "senseId": "1285",
+      "spelling": "explain",
+      "translationPt": "Explicar (tornar compreensível)",
+      "meaning": "explicar (tornar compreensível)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Can you ___ how the ticket machine works?"
+      ]
+    },
+    {
+      "senseId": "1286",
+      "spelling": "movie",
+      "translationPt": "Filme (obra de cinema)",
+      "meaning": "filme (obra de cinema)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "We saw a ___ about a family living on a boat."
+      ]
+    },
+    {
+      "senseId": "1287",
+      "spelling": "hair",
+      "translationPt": "Cabelo (fios da cabeça)",
+      "meaning": "cabelo (fios da cabeça)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "7",
+          "name": "Saúde"
+        }
+      ],
+      "hints": [
+        "She tied her ___ back before cooking."
+      ]
+    },
+    {
+      "senseId": "1288",
+      "spelling": "tea",
+      "translationPt": "Chá (bebida)",
+      "meaning": "chá (bebida)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "4",
+          "name": "Alimentação"
+        }
+      ],
+      "hints": [
+        "Would you like a cup of ___ with your toast?"
+      ]
+    },
+    {
+      "senseId": "1289",
+      "spelling": "research",
+      "translationPt": "Pesquisa (investigação sistemática)",
+      "meaning": "pesquisa (investigação sistemática)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "The lab is doing ___ on sleep and memory."
+      ]
+    },
+    {
+      "senseId": "1290",
+      "spelling": "rule",
+      "translationPt": "Regra (norma)",
+      "meaning": "regra (norma)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "There is one ___ in this room: leave your shoes by the door."
+      ]
+    },
+    {
+      "senseId": "1291",
+      "spelling": "size",
+      "translationPt": "Tamanho (dimensão)",
+      "meaning": "tamanho (dimensão)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "This jacket is the wrong ___ for me."
+      ]
+    },
+    {
+      "senseId": "1292",
+      "spelling": "fill",
+      "translationPt": "Encher (pôr conteúdo até completar)",
+      "meaning": "encher (pôr conteúdo até completar)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "4",
+          "name": "Alimentação"
+        }
+      ],
+      "hints": [
+        "___ the pot with water before you turn on the stove."
+      ]
+    },
+    {
+      "senseId": "1293",
+      "spelling": "extra",
+      "translationPt": "Extra (além do necessário)",
+      "meaning": "extra (além do necessário)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Bring an ___ towel in case it rains."
+      ]
+    },
+    {
+      "senseId": "1294",
+      "spelling": "bag",
+      "translationPt": "Sacola (recipiente flexível)",
+      "meaning": "sacola (recipiente flexível)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The clerk put the oranges in a paper ___."
+      ]
+    },
+    {
+      "senseId": "1295",
+      "spelling": "eye",
+      "translationPt": "Olho (órgão da visão)",
+      "meaning": "olho (órgão da visão)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "7",
+          "name": "Saúde"
+        }
+      ],
+      "hints": [
+        "A grain of sand got into my left ___."
+      ]
+    },
+    {
+      "senseId": "1296",
+      "spelling": "document",
+      "translationPt": "Documento (registro escrito)",
+      "meaning": "documento (registro escrito)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "Please sign the ___ before you hand it in."
+      ]
+    },
+    {
+      "senseId": "1297",
+      "spelling": "product",
+      "translationPt": "Produto (mercadoria à venda)",
+      "meaning": "produto (mercadoria à venda)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "A customer asked if the ___ came in a larger bottle."
+      ]
+    },
+    {
+      "senseId": "1298",
+      "spelling": "floor",
+      "translationPt": "Chão (superfície interna de um cômodo)",
+      "meaning": "chão (superfície interna de um cômodo)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "We sat on the ___ while the chairs were being fixed."
+      ]
+    },
+    {
+      "senseId": "1299",
+      "spelling": "quick",
+      "translationPt": "Rápido (que leva pouco tempo)",
+      "meaning": "rápido (que leva pouco tempo)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "We made a ___ stop for fuel before the ferry."
+      ]
+    },
+    {
+      "senseId": "1300",
+      "spelling": "aware",
+      "translationPt": "Ciente (informado sobre algo)",
+      "meaning": "ciente (informado sobre algo)",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "Are you ___ of the change to the delivery schedule?"
+      ]
+    },
+    {
+      "senseId": "1301",
+      "spelling": "copy",
+      "translationPt": "Cópia (reprodução de um documento)",
+      "meaning": "cópia (reprodução de um documento)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "Keep a ___ of the receipt for your records."
+      ]
+    },
+    {
+      "senseId": "1302",
+      "spelling": "effort",
+      "translationPt": "Esforço (empenho em uma tarefa)",
+      "meaning": "esforço (empenho em uma tarefa)",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "They made a real ___ to fix the problem before anyone noticed."
+      ]
+    },
+    {
+      "senseId": "1303",
+      "spelling": "review",
+      "translationPt": "Reavaliação (nova análise)",
+      "meaning": "reavaliação (nova análise)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "The safety procedures will undergo a ___ next month."
+      ]
+    },
+    {
+      "senseId": "1304",
+      "spelling": "air",
+      "translationPt": "Ar (mistura de gases que respiramos)",
+      "meaning": "ar (mistura de gases que respiramos)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "6",
+          "name": "Natureza"
+        }
+      ],
+      "hints": [
+        "Let's open a window and let in some fresh ___."
+      ]
+    },
+    {
+      "senseId": "1305",
+      "spelling": "visit",
+      "translationPt": "Visitar (ir conhecer um lugar)",
+      "meaning": "visitar (ir conhecer um lugar)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "2",
+          "name": "Viagens"
+        }
+      ],
+      "hints": [
+        "We plan to ___ the castle on Thursday."
+      ]
+    },
+    {
+      "senseId": "1306",
+      "spelling": "awful",
+      "translationPt": "Horrível (muito ruim)",
+      "meaning": "horrível (muito ruim)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The milk smelled ___, so I poured it away."
+      ]
+    },
+    {
+      "senseId": "1307",
+      "spelling": "receive",
+      "translationPt": "Receber (algo entregue ou enviado)",
+      "meaning": "receber (algo entregue ou enviado)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "You will ___ a message when your order is ready."
+      ]
+    },
+    {
+      "senseId": "1308",
+      "spelling": "focus",
+      "translationPt": "Concentrar-se (dirigir a atenção)",
+      "meaning": "concentrar-se (dirigir a atenção)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "During the meeting, try to ___ on one question at a time."
+      ]
+    },
+    {
+      "senseId": "1309",
+      "spelling": "surprise",
+      "translationPt": "Surpresa (acontecimento inesperado)",
+      "meaning": "surpresa (acontecimento inesperado)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "It was a ___ to see my cousin at the airport."
+      ]
+    },
+    {
+      "senseId": "1310",
+      "spelling": "apply",
+      "translationPt": "Aplicar (espalhar sobre uma superfície)",
+      "meaning": "aplicar (espalhar sobre uma superfície)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "7",
+          "name": "Saúde"
+        }
+      ],
+      "hints": [
+        "___ the cream to clean skin before bed."
+      ]
+    },
+    {
+      "senseId": "1311",
+      "spelling": "create",
+      "translationPt": "Criar (fazer existir)",
+      "meaning": "criar (fazer existir)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "You can ___ a new folder for the photos."
+      ]
+    },
+    {
+      "senseId": "1312",
+      "spelling": "appear",
+      "translationPt": "Aparecer (tornar-se visível)",
+      "meaning": "aparecer (tornar-se visível)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Clouds began to ___ over the mountains."
+      ]
+    },
+    {
+      "senseId": "1313",
+      "spelling": "above",
+      "translationPt": "Acima (em posição mais alta)",
+      "meaning": "acima (em posição mais alta)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The shop is on the ground floor. I live one floor ___."
+      ]
+    },
+    {
+      "senseId": "1314",
+      "spelling": "describe",
+      "translationPt": "Descrever (dizer como algo é)",
+      "meaning": "descrever (dizer como algo é)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Can you ___ the backpack you lost?"
+      ]
+    },
+    {
+      "senseId": "1315",
+      "spelling": "role",
+      "translationPt": "Papel (função desempenhada)",
+      "meaning": "papel (função desempenhada)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "Her ___ is to welcome new volunteers."
+      ]
+    },
+    {
+      "senseId": "1316",
+      "spelling": "join",
+      "translationPt": "Entrar para (tornar-se integrante)",
+      "meaning": "entrar para (tornar-se integrante)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "I'd like to ___ the neighborhood choir."
+      ]
+    },
+    {
+      "senseId": "1317",
+      "spelling": "practice",
+      "translationPt": "Prática (treino por repetição)",
+      "meaning": "prática (treino por repetição)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Playing the piano well takes ___."
+      ]
+    },
+    {
+      "senseId": "1318",
+      "spelling": "customer",
+      "translationPt": "Cliente (pessoa que compra)",
+      "meaning": "cliente (pessoa que compra)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "The first ___ bought a loaf of bread."
+      ]
+    },
+    {
+      "senseId": "1319",
+      "spelling": "finally",
+      "translationPt": "Finalmente (depois de esperar)",
+      "meaning": "finalmente (depois de esperar)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "After two hours in line, we ___ got inside."
+      ]
+    },
+    {
+      "senseId": "1320",
+      "spelling": "improve",
+      "translationPt": "Melhorar (tornar algo melhor)",
+      "meaning": "melhorar (tornar algo melhor)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Adding a lamp would ___ the lighting in this room."
+      ]
+    },
+    {
+      "senseId": "1321",
+      "spelling": "field",
+      "translationPt": "Campo (terreno aberto)",
+      "meaning": "campo (terreno aberto)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "6",
+          "name": "Natureza"
+        }
+      ],
+      "hints": [
+        "The sheep are in the ___ behind the barn."
+      ]
+    },
+    {
+      "senseId": "1322",
+      "spelling": "risk",
+      "translationPt": "Risco (possibilidade de dano)",
+      "meaning": "risco (possibilidade de dano)",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "7",
+          "name": "Saúde"
+        }
+      ],
+      "hints": [
+        "The nurse explained the ___ of infection."
+      ]
+    },
+    {
+      "senseId": "1323",
+      "spelling": "space",
+      "translationPt": "Espaço (área livre)",
+      "meaning": "espaço (área livre)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Leave some ___ between the plants so they can grow."
+      ]
+    },
+    {
+      "senseId": "1324",
+      "spelling": "animal",
+      "translationPt": "Animal (ser vivo)",
+      "meaning": "animal (ser vivo)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "6",
+          "name": "Natureza"
+        }
+      ],
+      "hints": [
+        "That ___ comes out of its burrow at night."
+      ]
+    },
+    {
+      "senseId": "1325",
+      "spelling": "arrive",
+      "translationPt": "Chegar (ao destino)",
+      "meaning": "chegar (ao destino)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "2",
+          "name": "Viagens"
+        }
+      ],
+      "hints": [
+        "The train should ___ before nine."
+      ]
+    },
+    {
+      "senseId": "1326",
+      "spelling": "patient",
+      "translationPt": "Paciente (pessoa em atendimento médico)",
+      "meaning": "paciente (pessoa em atendimento médico)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "7",
+          "name": "Saúde"
+        }
+      ],
+      "hints": [
+        "The nurse brought the ___ a glass of water."
+      ]
+    },
+    {
+      "senseId": "1327",
+      "spelling": "arm",
+      "translationPt": "Braço (parte do corpo)",
+      "meaning": "braço (parte do corpo)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "7",
+          "name": "Saúde"
+        }
+      ],
+      "hints": [
+        "She held the parcel under her left ___."
+      ]
+    },
+    {
+      "senseId": "1328",
+      "spelling": "heart",
+      "translationPt": "Coração (órgão)",
+      "meaning": "coração (órgão)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "7",
+          "name": "Saúde"
+        }
+      ],
+      "hints": [
+        "Your ___ beats faster when you run uphill."
+      ]
+    }
+  ]
+}

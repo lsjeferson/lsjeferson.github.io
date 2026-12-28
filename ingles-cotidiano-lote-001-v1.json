@@ -1,0 +1,520 @@
+{
+  "schema": 1,
+  "id": "ingles-cotidiano-lote-001",
+  "version": 1,
+  "senses": [
+    {
+      "senseId": "1101",
+      "spelling": "still",
+      "meaning": "continuidade de uma situação",
+      "translationPt": "Ainda (algo continua)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The bakery is ___ open, so we can buy bread now."
+      ]
+    },
+    {
+      "senseId": "1103",
+      "spelling": "hard",
+      "meaning": "exigir esforço para realizar",
+      "translationPt": "Difícil (de fazer)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "In the workshop, it is ___ to hear the phone over the machines."
+      ]
+    },
+    {
+      "senseId": "1104",
+      "spelling": "wrong",
+      "meaning": "estar incorreto",
+      "translationPt": "Errado (com informação incorreta)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "This address is ___; the building number should be 42."
+      ]
+    },
+    {
+      "senseId": "1105",
+      "spelling": "easy",
+      "meaning": "exigir pouco esforço",
+      "translationPt": "Fácil (de fazer)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "This lock is ___ to open with the right key."
+      ]
+    },
+    {
+      "senseId": "1106",
+      "spelling": "door",
+      "meaning": "peça móvel que abre e fecha uma passagem",
+      "translationPt": "Porta (de um cômodo)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Please close the ___ so the baby can sleep."
+      ]
+    },
+    {
+      "senseId": "1107",
+      "spelling": "drive",
+      "meaning": "controlar um veículo ao volante",
+      "translationPt": "Dirigir (um veículo)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "2",
+          "name": "Viagens"
+        }
+      ],
+      "hints": [
+        "I can ___ the van if you show me which road to take."
+      ]
+    },
+    {
+      "senseId": "1108",
+      "spelling": "shop",
+      "meaning": "estabelecimento de venda ao público",
+      "translationPt": "Loja (comércio)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The ___ across the street sells shoes."
+      ]
+    },
+    {
+      "senseId": "1109",
+      "spelling": "check",
+      "meaning": "comparar uma informação para verificar se está correta",
+      "translationPt": "Conferir (uma informação)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "5",
+          "name": "Trabalho"
+        }
+      ],
+      "hints": [
+        "Can you ___ the figures before I send the invoice?"
+      ]
+    },
+    {
+      "senseId": "1110",
+      "spelling": "full",
+      "meaning": "conter tudo o que cabe",
+      "translationPt": "Cheio (sem espaço para mais)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "4",
+          "name": "Alimentação"
+        }
+      ],
+      "hints": [
+        "The jug is ___, so pour some water out first."
+      ]
+    },
+    {
+      "senseId": "1111",
+      "spelling": "usually",
+      "meaning": "ocorrer como rotina na maioria das vezes",
+      "translationPt": "Geralmente (como hábito)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "I ___ take the stairs unless I have heavy bags."
+      ]
+    },
+    {
+      "senseId": "1112",
+      "spelling": "road",
+      "meaning": "via por onde circulam veículos",
+      "translationPt": "Estrada (via para veículos)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "2",
+          "name": "Viagens"
+        }
+      ],
+      "hints": [
+        "Take the narrow ___ past the farm to reach the village."
+      ]
+    },
+    {
+      "senseId": "1113",
+      "spelling": "almost",
+      "meaning": "ficar perto de acontecer por completo",
+      "translationPt": "Quase (faltou pouco)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "I ___ dropped my phone when the bus stopped."
+      ]
+    },
+    {
+      "senseId": "1114",
+      "spelling": "often",
+      "meaning": "com frequência",
+      "translationPt": "Com frequência",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "We ___ see deer near the river in the early morning."
+      ]
+    },
+    {
+      "senseId": "1115",
+      "spelling": "soon",
+      "meaning": "acontecer em pouco tempo",
+      "translationPt": "Em breve",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "The next bus should arrive ___, so let's wait here."
+      ]
+    },
+    {
+      "senseId": "1116",
+      "spelling": "cold",
+      "meaning": "infecção viral leve com sintomas nasais",
+      "translationPt": "Resfriado (doença)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "7",
+          "name": "Saúde"
+        }
+      ],
+      "hints": [
+        "My nose won't stop running. I think I have a ___."
+      ]
+    },
+    {
+      "senseId": "1117",
+      "spelling": "park",
+      "meaning": "área verde urbana de lazer",
+      "translationPt": "Parque (área pública de lazer)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "6",
+          "name": "Natureza"
+        }
+      ],
+      "hints": [
+        "Let's have a picnic in the ___ behind the library."
+      ]
+    },
+    {
+      "senseId": "1118",
+      "spelling": "hot",
+      "meaning": "ter temperatura alta",
+      "translationPt": "Quente (temperatura alta)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "4",
+          "name": "Alimentação"
+        }
+      ],
+      "hints": [
+        "The soup is still too ___ to eat."
+      ]
+    },
+    {
+      "senseId": "1119",
+      "spelling": "hospital",
+      "meaning": "local de atendimento médico a pacientes",
+      "translationPt": "Hospital (local de atendimento)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "7",
+          "name": "Saúde"
+        }
+      ],
+      "hints": [
+        "The ambulance took her to the nearest ___."
+      ]
+    },
+    {
+      "senseId": "1120",
+      "spelling": "cheap",
+      "meaning": "custar pouco",
+      "translationPt": "Barato (de preço baixo)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "I bought this coat on sale, so it was quite ___."
+      ]
+    },
+    {
+      "senseId": "1121",
+      "spelling": "bus",
+      "meaning": "veículo coletivo rodoviário",
+      "translationPt": "Ônibus (transporte coletivo)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "2",
+          "name": "Viagens"
+        }
+      ],
+      "hints": [
+        "The ___ to the airport stops outside the museum."
+      ]
+    },
+    {
+      "senseId": "1122",
+      "spelling": "borrow",
+      "meaning": "receber temporariamente com intenção de devolver",
+      "translationPt": "Pedir emprestado",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "May I ___ your umbrella until tomorrow?"
+      ]
+    },
+    {
+      "senseId": "1123",
+      "spelling": "afford",
+      "meaning": "poder pagar (ter dinheiro suficiente)",
+      "translationPt": "Poder pagar (ter dinheiro suficiente)",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Can we ___ a hotel near the station this weekend?"
+      ]
+    },
+    {
+      "senseId": "1124",
+      "spelling": "on time",
+      "meaning": "na hora (sem atraso)",
+      "translationPt": "Na hora (sem atraso)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "2",
+          "name": "Viagens"
+        }
+      ],
+      "hints": [
+        "If the ferry leaves ___, we can still make our connection."
+      ]
+    },
+    {
+      "senseId": "1125",
+      "spelling": "look after",
+      "meaning": "ficar responsável pelos cuidados de uma criança",
+      "translationPt": "Cuidar de (uma criança)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "My aunt can ___ the kids while I go to the dentist."
+      ]
+    },
+    {
+      "senseId": "1126",
+      "spelling": "turn on",
+      "meaning": "acionar um aparelho para começar a funcionar",
+      "translationPt": "Ligar (um aparelho)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Could you ___ the fan? It's getting warm in here."
+      ]
+    },
+    {
+      "senseId": "1127",
+      "spelling": "get up",
+      "meaning": "erguer-se da posição sentada",
+      "translationPt": "Levantar-se (ficar de pé)",
+      "level": {
+        "id": "2",
+        "name": "Intermediário"
+      },
+      "categories": [
+        {
+          "id": "2",
+          "name": "Viagens"
+        }
+      ],
+      "hints": [
+        "Wait until the bus stops before you ___ from your seat."
+      ]
+    },
+    {
+      "senseId": "1128",
+      "spelling": "window",
+      "meaning": "abertura com vidro na parede",
+      "translationPt": "Janela (abertura na parede)",
+      "level": {
+        "id": "1",
+        "name": "Básico"
+      },
+      "categories": [
+        {
+          "id": "1",
+          "name": "Cotidiano"
+        }
+      ],
+      "hints": [
+        "Please open the ___ to let some air into the kitchen."
+      ]
+    }
+  ]
+}
